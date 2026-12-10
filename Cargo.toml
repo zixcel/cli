@@ -22,7 +22,7 @@ resolver = "3"
 
 [dependencies]
 zix-operation-contracts = { path = "crates/operation-contracts" }
-serde-saphyr = { version = "=2.2.0", default-features = false, features = ["deserialize"] }
+serde-saphyr = { version = "=3.0.0", default-features = false, features = ["deserialize"] }
 url = "2.5"
 zixcel-bounded-io = { git = "https://github.com/zixcel/zixcel-contracts", rev = "aaee846dcb1ce527c9d05ba2ddd660e1f72efdc7" }
 serde = { version = "1.0", features = ["derive"] }
